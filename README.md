@@ -11,6 +11,7 @@
 | **Latest release** (management packs and documentation) | [BPIT.CiscoDNA.zip](https://github.com/BPITConsulting/cisco-catalyst-scom/releases/latest/download/BPIT.CiscoDNA.zip) |
 | Release notes and earlier versions | [Releases](https://github.com/BPITConsulting/cisco-catalyst-scom/releases) |
 | **Trial license, price quote or question** | [Contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg) |
+| Prices, early adopter offer and installation package | [Pricing](#pricing) |
 | BP IT Consulting | [www.bpitconsulting.be](https://www.bpitconsulting.be/en/) |
 
 These links always point to the newest version.
@@ -87,12 +88,67 @@ The state of every switch, with its management IP address, site, platform, role 
 The management pack needs a license per Catalyst Center, issued by BP IT Consulting. Without a license it discovers and monitors nothing for that Catalyst Center: only the monitor *BP IT License* is active, and its alert shows the id of the site Global you need to request the license. That id stays the same through upgrades, hardware replacement and a restore from backup.
 
 * **Trial:** 30 days, with full functionality.
-* **After the trial:** a yearly subscription or a perpetual license. Converting needs no new import: you receive a new license line.
+* **After the trial:** a yearly subscription or a perpetual license (see *Pricing*). Converting needs no new import: you receive a new license line.
 * **Local check:** the license is checked on the watcher node. The management pack does not contact BP IT Consulting or the internet, and sends no data outside your network.
 
 ## Pricing
 
-Prices per Catalyst Center, and a fixed-price remote installation by BP IT Consulting, are available on request: use the **[contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg)**.
+### License
+
+One license per Catalyst Center, as a yearly subscription. The tier follows the number of network devices managed by that Catalyst Center: switches, access points, wireless controllers, routers, firewalls and other devices.
+
+| Tier | Network devices in the Catalyst Center | Price per Catalyst Center per year |
+|---|---|---|
+| Small | up to 250 | € 2,400 |
+| Medium | up to 1,500 | € 4,800 |
+| Large | unlimited | € 9,600 |
+
+Included: all new versions released during the subscription, and support by e-mail (best effort, answer within 2 business days).
+
+### More than one Catalyst Center
+
+The Catalyst Center with the highest tier pays the full price. Every other Catalyst Center of the same customer gets a discount on its own tier:
+
+| Catalyst Center | Discount on its tier |
+|---|---|
+| Additional production Catalyst Center | 25 % |
+| Disaster recovery or standby Catalyst Center (mostly passive, no more devices than the Catalyst Center it protects) | 50 % |
+| Lab or test Catalyst Center (up to 50 devices, not used for production) | free |
+
+These discounts do not combine with each other, nor with the early adopter offer.
+
+### Perpetual license
+
+Instead of the yearly subscription, you can buy a perpetual license per Catalyst Center, paid once: 2.5 times the yearly price of that Catalyst Center, after the discounts above.
+
+| Tier | Perpetual license, once | Maintenance per year, from the second year |
+|---|---|---|
+| Small | € 6,000 | € 1,200 |
+| Medium | € 12,000 | € 2,400 |
+| Large | € 24,000 | € 4,800 |
+
+* **First year:** new versions and support by e-mail are included.
+* **Maintenance** from the second year: 20 % of the license price per year, for new versions and support by e-mail. It is optional: without maintenance the license keeps working, with the last version you received.
+* **Early adopter offer:** the same amount as with a subscription, 50 % of one year's subscription of the full-price Catalyst Center, is deducted from the perpetual license.
+
+### Early adopter offer
+
+The management pack is in its test phase. The **first 5 customers get 50 % off the first year** of the license of their full-price Catalyst Center (the one with the highest tier), in return for:
+
+* feedback on what works and what is missing;
+* permission to mention them as an (anonymous) reference.
+
+### Installation package: € 899
+
+A fixed-price, remote installation by BP IT Consulting, for one SCOM management group and up to two Catalyst Centers:
+
+* check of the requirements: Catalyst Center service account, certificate, network access;
+* setup of the watcher node and registration of your Catalyst Centers;
+* import of the management packs, Run As account and license;
+* check of the inventory, health states, alerts and performance data;
+* a handover session, and a follow-up call after one week to tune thresholds and noisy monitors.
+
+All prices are in euro, excluding VAT. To order, request a quote or ask about larger environments, use the **[contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg)**.
 
 ## Contact
 
