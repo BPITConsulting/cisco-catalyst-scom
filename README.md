@@ -4,15 +4,17 @@
 
 *Supplier: [BP IT Consulting](https://www.bpitconsulting.be/en/). Status: test phase.*
 
+**Product page:** [www.bpitconsulting.be/en/cisco-catalyst-scom-management-pack/](https://www.bpitconsulting.be/en/cisco-catalyst-scom-management-pack/)
+
 ## Download
 
 | | |
 |---|---|
 | **Latest release** (management packs and documentation) | [BPIT.CiscoDNA.zip](https://github.com/BPITConsulting/cisco-catalyst-scom/releases/latest/download/BPIT.CiscoDNA.zip) |
 | Release notes and earlier versions | [Releases](https://github.com/BPITConsulting/cisco-catalyst-scom/releases) |
-| **Trial license, price quote or question** | [Contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg) |
+| **Trial license, price quote or question** | [Contact form](https://forms.cloud.microsoft/e/UwtXutZXkr) |
 | Prices, early adopter offer and installation package | [Pricing](#pricing) |
-| BP IT Consulting | [www.bpitconsulting.be](https://www.bpitconsulting.be/en/) |
+| Product page on the website | [bpitconsulting.be](https://www.bpitconsulting.be/en/cisco-catalyst-scom-management-pack/) |
 
 These links always point to the newest version.
 
@@ -80,7 +82,7 @@ The state of every switch, with its management IP address, site, platform, role 
 
 1. Download [BPIT.CiscoDNA.zip](https://github.com/BPITConsulting/cisco-catalyst-scom/releases/latest/download/BPIT.CiscoDNA.zip) and import the management packs in SCOM: Library, Discovery, Monitoring, Visualization.
 2. Register your Catalyst Center on the watcher node with the console task *Catalyst Center: configure on this server*, and create the Run As account (installation guide §6 and §7).
-3. Request a **30-day trial license** with the [contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg), with the id of the site Global of your Catalyst Center: the alert of the license monitor shows it (installation guide §8 and §9).
+3. Request a **30-day trial license** with the [contact form](https://forms.cloud.microsoft/e/UwtXutZXkr), with the id of the site Global of your Catalyst Center: the alert of the license monitor shows it (installation guide §8 and §9).
 4. Install the license with the console task *Catalyst Center: install license* (installation guide §10). The first health states appear within minutes.
 
 ## License
@@ -148,13 +150,13 @@ A fixed-price, remote installation by BP IT Consulting, for one SCOM management 
 * check of the inventory, health states, alerts and performance data;
 * a handover session, and a follow-up call after one week to tune thresholds and noisy monitors.
 
-All prices are in euro, excluding VAT. To order, request a quote or ask about larger environments, use the **[contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg)**.
+All prices are in euro, excluding VAT. To order, request a quote or ask about larger environments, use the **[contact form](https://forms.cloud.microsoft/e/UwtXutZXkr)**.
 
 ## Contact
 
-To request a trial license or a price quote, or to ask a question, use the **[contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg)**. BP IT Consulting answers by e-mail.
+To request a trial license or a price quote, or to ask a question, use the **[contact form](https://forms.cloud.microsoft/e/UwtXutZXkr)**. BP IT Consulting answers by e-mail.
 
-More about BP IT Consulting and its other management packs, such as the [VMware vSphere Management Pack for SCOM](https://github.com/BPITConsulting/vmware-scom): [www.bpitconsulting.be](https://www.bpitconsulting.be/en/).
+More about the management pack and the other services of BP IT Consulting, such as the [VMware vSphere Management Pack for SCOM](https://github.com/BPITConsulting/vmware-scom): [www.bpitconsulting.be](https://www.bpitconsulting.be/en/cisco-catalyst-scom-management-pack/).
 
 ---
 
